@@ -23,25 +23,25 @@ I enjoy creating things that reflect my imagination while challenging myself to 
 ### Currently Learning & Exploring
 
 <p align="center">
-  <img src="./java.png" alt="Java" width="47%">
-  <img src="./python.png" alt="Python" width="47%">
+  <img src="https://raw.githubusercontent.com/CreatedBySha/CreatedBySha/main/java.png?v=4" alt="Java" width="47%">
+  <img src="https://raw.githubusercontent.com/CreatedBySha/CreatedBySha/main/python.png?v=4" alt="Python" width="47%">
 </p>
 
 <p align="center">
-  <img src="./javascript.png" alt="JavaScript" width="47%">
-  <img src="./csharp.png" alt="C#" width="47%">
+  <img src="https://raw.githubusercontent.com/CreatedBySha/CreatedBySha/main/javascript.png?v=4" alt="JavaScript" width="47%">
+  <img src="https://raw.githubusercontent.com/CreatedBySha/CreatedBySha/main/csharp.png?v=4" alt="C#" width="47%">
 </p>
 
 ### Development Tools
 
 <p align="center">
-  <img src="./vscode.png" alt="VS Code" width="47%">
-  <img src="./github.png" alt="GitHub" width="47%">
+  <img src="https://raw.githubusercontent.com/CreatedBySha/CreatedBySha/main/vscode.png?v=4" alt="VS Code" width="47%">
+  <img src="https://raw.githubusercontent.com/CreatedBySha/CreatedBySha/main/github.png?v=4" alt="GitHub" width="47%">
 </p>
 
 <p align="center">
-  <img src="./unity.png" alt="Unity" width="47%">
-  <img src="./blender.png" alt="Blender" width="47%">
+  <img src="https://raw.githubusercontent.com/CreatedBySha/CreatedBySha/main/unity.png?v=4" alt="Unity" width="47%">
+  <img src="https://raw.githubusercontent.com/CreatedBySha/CreatedBySha/main/blender.png?v=4" alt="Blender" width="47%">
 </p>
 
 <p align="center">
