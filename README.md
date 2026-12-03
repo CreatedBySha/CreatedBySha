@@ -1,6 +1,6 @@
-<h1 align="center">✦ Created By Sha ✦</h1>
-
-<h3 align="center">Creating My Own Dimensions</h3>
+<p align="center">
+  <img src="./cb35457d-7c68-4166-88d3-472a8471009e.png" alt="Created By Sha" width="100%">
+</p>
 
 <p align="center">
   Software Engineering • AI • XR • Creative Technology
