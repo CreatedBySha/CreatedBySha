@@ -2,13 +2,13 @@
   <img src="./cb35457d-7c68-4166-88d3-472a8471009e.png" alt="Created By Sha" width="100%">
 </p>
 
-<p align="center">
-  Software Engineering • AI • XR • Creative Technology
-</p>
+<h4 align="center">
+  SOFTWARE ENGINEERING • AI • XR • CREATIVE TECHNOLOGY
+</h4>
 
 ---
 
-## 💜 Behind the Creation
+## ✦ Behind the Creation
 
 My imagination doesn't stop at reality.
 
@@ -16,24 +16,41 @@ I'm a Computer Science student at Southern New Hampshire University with a conce
 
 I enjoy creating things that reflect my imagination while challenging myself to learn how they work.
 
-## 💻 My Development Toolbox
+---
+
+## ✦ My Development Toolbox
 
 ### Currently Learning & Exploring
 
-![Java](https://img.shields.io/badge/Java-FF1493?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-00F5D4?style=for-the-badge)
-![JavaScript](https://img.shields.io/badge/JavaScript-FFFF00?style=for-the-badge)
-![C%23](https://img.shields.io/badge/C%23-C77DFF?style=for-the-badge)
+<p align="center">
+  <img src="./java.png" alt="Java" width="47%">
+  <img src="./python.png" alt="Python" width="47%">
+</p>
+
+<p align="center">
+  <img src="./javascript.png" alt="JavaScript" width="47%">
+  <img src="./csharp.png" alt="C#" width="47%">
+</p>
 
 ### Development Tools
 
-![VS Code](https://img.shields.io/badge/VS_Code-FF1493?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-B6FF00?style=for-the-badge)
-![GitHub](https://img.shields.io/badge/GitHub-C77DFF?style=for-the-badge)
-![Unity](https://img.shields.io/badge/Unity-00F5D4?style=for-the-badge)
-![Blender](https://img.shields.io/badge/Blender-FFFF00?style=for-the-badge)
+<p align="center">
+  <img src="./vscode.png" alt="VS Code" width="47%">
+  <img src="./github.png" alt="GitHub" width="47%">
+</p>
 
-## 🎓 Education & Credentials
+<p align="center">
+  <img src="./unity.png" alt="Unity" width="47%">
+  <img src="./blender.png" alt="Blender" width="47%">
+</p>
+
+<p align="center">
+  Git • Version Control
+</p>
+
+---
+
+## ✦ Education & Credentials
 
 **Southern New Hampshire University**
 
@@ -49,7 +66,9 @@ Currently pursuing
 
 • IBM Cybersecurity
 
-## ✨ Dimensions in Development
+---
+
+## ✦ Dimensions in Development
 
 | Project | Focus | Status |
 |---|---|---|
@@ -60,7 +79,9 @@ Currently pursuing
 | HER Sanctuary | Immersive Meditation | Planned |
 | HER WORLD | VR World Building | Existing Worlds & Ongoing Development |
 
-## 🌐 Beyond the Code
+---
+
+## ✦ Beyond the Code
 
 Virtual world building is where my creativity truly comes alive. I've already created VR worlds and continue to design, build, and explore immersive environments.
 
